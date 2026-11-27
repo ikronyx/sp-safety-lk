@@ -1,33 +1,31 @@
-// Edit this array to add, update or remove products. This remains the ONLY product source.
-// No rebuild needed: product views, category links, metadata and structured data read this array.
-// Supplied prices are LKR guide prices; keep IDs and exact image paths stable.
+// Edit this array to add, update or remove products. Prices are LKR. Keep IDs unique and stable.
 window.SP_PRODUCTS = [
   {
     "id": "apron-rexin",
-    "name": "Rexin Apron",
+    "name": "Apron Rexin",
     "category": "Body Protection",
     "price": 1500.0,
     "image": "images/products/Body Protection/2_Apron Rexin - 1500.jpg",
     "featured": false,
-    "description": "Rexin apron from the body protection range. Ask about apron dimensions, fastening and cleaning instructions before selecting a size."
+    "description": "Apron Rexin from our body protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "safety-vest-v-shape",
-    "name": "V-Shape Safety Vest",
+    "name": "Safety Vest V Shape",
     "category": "Body Protection",
     "price": 950.0,
     "image": "images/products/Body Protection/6_Safety Vest V shape - 950.jpg",
     "featured": true,
-    "description": "Safety vest with a V-shape design. Ask about available sizes, colours and the visibility details of the supplied vest."
+    "description": "Safety Vest V Shape from our body protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "chemical-resistant-coverall",
-    "name": "Chemical-Resistant Coverall",
+    "name": "Chemical Resistant Coverall",
     "category": "Body Protection",
     "price": 12500.0,
     "image": "images/products/Body Protection/CHEMICAL RESISTANT COVERALL - 12500.webp",
     "featured": false,
-    "description": "Coverall described in the supplied listing as chemical-resistant. Confirm the material, chemical compatibility and supporting documentation for your intended task."
+    "description": "Chemical Resistant Coverall from our body protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "cool-room-freezer-jacket",
@@ -36,25 +34,25 @@ window.SP_PRODUCTS = [
     "price": 9000.0,
     "image": "images/products/Body Protection/cool room freezer jacket - 9000.webp",
     "featured": false,
-    "description": "Jacket listed for cool room and freezer clothing requirements. Ask for sizing, insulation details and the specified temperature range before use."
+    "description": "Cool Room Freezer Jacket from our body protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "cool-room-trouser",
-    "name": "Cool Room Trousers",
+    "name": "Cool Room Trouser",
     "category": "Body Protection",
     "price": 5350.0,
     "image": "images/products/Body Protection/COOL ROOM TROUSER - 5350.webp",
     "featured": false,
-    "description": "Trousers from the cool room clothing range. Ask for sizes, fabric details and temperature suitability when putting together your workwear selection."
+    "description": "Cool Room Trouser from our body protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "dark-blue-cotton-mechanic-coverall-two-piece-workwear-s-xxl",
-    "name": "Dark Blue Cotton Mechanic Coverall - Two-Piece Workwear (S-XXL)",
+    "name": "Dark Blue Cotton Mechanic Coverall Two Piece Workwear (S Xxl)",
     "category": "Body Protection",
     "price": 4500.0,
     "image": "images/products/Body Protection/Dark Blue Cotton Mechanic Coverall – Two‑Piece Workwear (S–XXL) - 4500.webp",
     "featured": false,
-    "description": "Dark blue cotton mechanic workwear listed as a two-piece set in sizes S-XXL. Confirm the size chart and which sizes can be supplied."
+    "description": "Dark Blue Cotton Mechanic Coverall Two Piece Workwear (S Xxl) from our body protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "genuine-leather-apron",
@@ -63,16 +61,16 @@ window.SP_PRODUCTS = [
     "price": 15500.0,
     "image": "images/products/Body Protection/GENUINE LEATHER APRON - 15500.webp",
     "featured": false,
-    "description": "Apron identified in the product list as genuine leather. Ask about its dimensions, leather thickness and fastening arrangement."
+    "description": "Genuine Leather Apron from our body protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "high-visibility-orange-safety-coverall-reflective-industrial-workwear",
-    "name": "High-Visibility Orange Safety Coverall - Reflective Workwear",
+    "name": "High Visibility Orange Safety Coverall Reflective Industrial Workwear",
     "category": "Body Protection",
     "price": 4000.0,
     "image": "images/products/Body Protection/High‑Visibility Orange Safety Coverall – Reflective Industrial Workwear - 4000.PNG",
     "featured": false,
-    "description": "Orange coverall described as high-visibility workwear with reflective detailing. Confirm the fit, fabric and any applicable visibility documentation with the supplier."
+    "description": "High Visibility Orange Safety Coverall Reflective Industrial Workwear from our body protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "lab-coat",
@@ -81,115 +79,115 @@ window.SP_PRODUCTS = [
     "price": 4000.0,
     "image": "images/products/Body Protection/LAB-COAT - 4000.webp",
     "featured": false,
-    "description": "Lab coat from the body protection collection. Ask about fabric, coat length, fastening style and available sizes."
+    "description": "Lab Coat from our body protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "orange-green-blue-safety-jacket-without-pocket",
-    "name": "Safety Jacket Without Pockets - Orange, Green or Blue",
+    "name": "Orange Green Blue Safety Jacket Without Pocket",
     "category": "Body Protection",
     "price": 900.0,
     "image": "images/products/Body Protection/orange green blue Safety jacket wo pocket - 900.jpg",
     "featured": false,
-    "description": "Safety jacket listed without pockets, with orange, green and blue mentioned in the source name. Confirm the colour and size required when enquiring."
+    "description": "Orange Green Blue Safety Jacket Without Pocket from our body protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "safety-jacket-mesh",
-    "name": "Mesh Safety Jacket",
+    "name": "Safety Jacket Mesh",
     "category": "Body Protection",
     "price": 550.0,
     "image": "images/products/Body Protection/Safety jacket Mesh - 550.PNG",
     "featured": false,
-    "description": "Mesh-style safety jacket. Ask about its available colours, sizes and fastening before adding it to your team clothing order."
+    "description": "Safety Jacket Mesh from our body protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "safety-jacket-pocket",
-    "name": "Safety Jacket with Pockets",
+    "name": "Safety Jacket Pocket",
     "category": "Body Protection",
     "price": 1250.0,
     "image": "images/products/Body Protection/SAFETY-JACKET-POCKET - 1250.webp",
     "featured": false,
-    "description": "Safety jacket identified as the pocket version. Ask about pocket layout, available colours and sizing."
+    "description": "Safety Jacket Pocket from our body protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "ear-plugs-with-cord",
-    "name": "Ear Plugs with Cord",
+    "name": "Ear Plugs With Cord",
     "category": "Ear Protection",
     "price": 185.0,
     "image": "images/products/Ear Protection/117_ear_plugs_with_cord - 185.jpg",
     "featured": true,
-    "description": "Corded ear plugs from the hearing protection range. Confirm the plug material, reuse instructions and documented noise attenuation before selection."
+    "description": "Ear Plugs With Cord from our ear protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "3m-peltor-optime-105-earmuff",
-    "name": "3M PELTOR OPTIME 105 Earmuff",
+    "name": "3M PELTOR Optime™ 105 Earmuff",
     "category": "Ear Protection",
     "price": 3500.0,
     "image": "images/products/Ear Protection/3M PELTOR OPTIME™ 105 Earmuff - 3500.webp",
     "featured": false,
-    "description": "Earmuff listed under the 3M PELTOR OPTIME 105 name. Confirm the exact model, fitting style and attenuation documentation before purchase."
+    "description": "3M PELTOR Optime™ 105 Earmuff from our ear protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "professional-hearing-protection-earmuffs",
-    "name": "Hearing Protection Earmuffs",
+    "name": "Professional Hearing Protection Earmuffs",
     "category": "Ear Protection",
     "price": 2900.0,
     "image": "images/products/Ear Protection/Professional Hearing Protection Earmuffs - 2900.webp",
     "featured": false,
-    "description": "Earmuffs from the ear protection collection. Ask about the fit, adjustment and measured noise attenuation for the model supplied."
+    "description": "Professional Hearing Protection Earmuffs from our ear protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "10-m-fall-arrester-retractable-lifeline-safety-device-for-working-at-heights",
-    "name": "10 m Retractable Fall Arrester",
+    "name": "10 M Fall Arrester Retractable Lifeline Safety Device For Working At Heights",
     "category": "Emergency Protection",
     "price": 28500.0,
     "image": "images/products/Emergency Protection/10 M Fall Arrester – Retractable Lifeline Safety Device for Working at Heights 28500.png",
     "featured": false,
-    "description": "Retractable fall arrester identified with a 10 m length. Request the exact model, connector details, inspection requirements and compatibility documentation before selection."
+    "description": "10 M Fall Arrester Retractable Lifeline Safety Device For Working At Heights from our emergency protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "2-in-1-emergency-glass-break-hammer-with-cutter",
-    "name": "2-in-1 Emergency Glass-Break Hammer with Cutter",
+    "name": "2 In 1 Emergency Glass Break Hammer With Cutter",
     "category": "Emergency Protection",
     "price": 2500.0,
     "image": "images/products/Emergency Protection/2 IN 1 EMERGENCY GLASS BREAK HAMMER WITH CUTTER - 2500.webp",
     "featured": false,
-    "description": "Two-in-one emergency tool combining a glass-break hammer and a cutter. Ask about mounting options and the intended applications for the supplied model."
+    "description": "2 In 1 Emergency Glass Break Hammer With Cutter from our emergency protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "30w-led-rechargeable-flashlight-ms-427-high-power-portable-light-with-lithium-battery",
-    "name": "MS-427 30W Rechargeable LED Flashlight",
+    "name": "30W LED Rechargeable Flashlight Ms 427 High Power Portable Light With Lithium Battery",
     "category": "Emergency Protection",
     "price": 6000.0,
     "image": "images/products/Emergency Protection/30W LED Rechargeable Flashlight MS‑427 – High‑Power Portable Light with Lithium Battery - 6000.webp",
     "featured": false,
-    "description": "Rechargeable LED flashlight identified as MS-427, with 30W and a lithium battery stated in the source name. Confirm battery specifications, charging accessories and runtime."
+    "description": "30W LED Rechargeable Flashlight Ms 427 High Power Portable Light With Lithium Battery from our emergency protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "70l-spill-kit-wheel-cart",
-    "name": "70 L Spill Kit Wheel Cart",
+    "name": "70L Spill Kit Wheel Cart",
     "category": "Emergency Protection",
     "price": 80000.0,
     "image": "images/products/Emergency Protection/70L Spill kit wheel cart - 80000.PNG",
     "featured": false,
-    "description": "Spill kit listed with a 70 L wheel cart. Ask for a contents list, the types of spills covered and replacement consumables."
+    "description": "70L Spill Kit Wheel Cart from our emergency protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "cycg-digital-food-thermometer-instant-read-cooking-probe-for-soups-bbq-meat-and-kitchen-use",
-    "name": "CYCG Digital Food Thermometer - Instant-Read Probe",
+    "name": "CYCG Digital Food Thermometer Instant Read Cooking Probe For Soups, BBQ Meat, And Kitchen Use",
     "category": "Emergency Protection",
     "price": 2300.0,
     "image": "images/products/Emergency Protection/CYCG Digital Food Thermometer – Instant Read Cooking Probe for Soups, BBQ Meat, and Kitchen Use - 2300.png",
     "featured": false,
-    "description": "CYCG digital probe thermometer listed for food and cooking measurements. Confirm the measurement range, accuracy, response time and cleaning instructions."
+    "description": "CYCG Digital Food Thermometer Instant Read Cooking Probe For Soups, BBQ Meat, And Kitchen Use from our emergency protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "easy-fold-plain-stretcher",
-    "name": "Easy-Fold Plain Stretcher",
+    "name": "Easy Fold Plain Stretcher",
     "category": "Emergency Protection",
     "price": 34000.0,
     "image": "images/products/Emergency Protection/EASY FOLD PLAIN STRETCHER - 34000.webp",
     "featured": false,
-    "description": "Plain stretcher listed with an easy-fold design. Confirm folded dimensions, load rating and handling instructions before ordering."
+    "description": "Easy Fold Plain Stretcher from our emergency protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "portable-eyewash-station",
@@ -198,7 +196,7 @@ window.SP_PRODUCTS = [
     "price": 60000.0,
     "image": "images/products/Emergency Protection/portable eye eash station - 60000.webp",
     "featured": false,
-    "description": "Portable eyewash station from the emergency protection range. Ask about capacity, mounting, refilling and maintenance requirements."
+    "description": "Portable Eyewash Station from our emergency protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "rotary-warning-light",
@@ -207,16 +205,16 @@ window.SP_PRODUCTS = [
     "price": 5000.0,
     "image": "images/products/Emergency Protection/ROTARY WARNING LIGHT - 5000.webp",
     "featured": false,
-    "description": "Rotary-style warning light. Confirm the supply voltage, light colour and mounting arrangement for the model supplied."
+    "description": "Rotary Warning Light from our emergency protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "safety-belt-with-double-d-ring",
-    "name": "Safety Belt with Double D-Ring",
+    "name": "Safety Belt With Double D Ring",
     "category": "Emergency Protection",
     "price": 2150.0,
     "image": "images/products/Emergency Protection/SAFETY BELT WITH DOUBLE D-RING - 2150.png",
     "featured": false,
-    "description": "Safety belt described with double D-rings. Confirm its intended function, sizing and compatible equipment; do not assume it replaces a fall-arrest harness."
+    "description": "Safety Belt With Double D Ring from our emergency protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "sp-safety-first-aid-box",
@@ -225,169 +223,169 @@ window.SP_PRODUCTS = [
     "price": 2500.0,
     "image": "images/products/Emergency Protection/SP Safety First Aid Box - 2500.png",
     "featured": true,
-    "description": "SP Safety first aid box from the emergency supplies range. Ask whether the quoted item includes contents and request the supplied kit list."
+    "description": "SP Safety First Aid Box from our emergency protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "spill-kit-in-high-visibility-bag-15ltr",
-    "name": "15 L Spill Kit in High-Visibility Bag",
+    "name": "Spill Kit In High Visibility Bag 15Ltr",
     "category": "Emergency Protection",
     "price": 25000.0,
     "image": "images/products/Emergency Protection/SPILL KIT IN HIGH-VISIBILITY BAG 15ltr - 25000.webp",
     "featured": false,
-    "description": "Spill kit listed in a high-visibility bag with a 15 L designation. Request the included absorbents, spill compatibility and replenishment details."
+    "description": "Spill Kit In High Visibility Bag 15Ltr from our emergency protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "stainless-steel-emergency-eyewash-shower",
-    "name": "Stainless Steel Emergency Eyewash and Shower",
+    "name": "Stainless Steel Emergency Eyewash & Shower",
     "category": "Emergency Protection",
     "price": 190500.0,
     "image": "images/products/Emergency Protection/STAINLESS STEEL EMERGENCY EYEWASH & SHOWER - 190500.webp",
     "featured": false,
-    "description": "Combined emergency eyewash and shower described as stainless steel. Confirm plumbing requirements, installation dimensions and maintenance instructions."
+    "description": "Stainless Steel Emergency Eyewash & Shower from our emergency protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "worksafe-wsfcr200-steel-cable-retractor",
-    "name": "WORKSAFE WSFCR200 Steel Cable Retractor",
+    "name": "WORKSAFE® Wsfcr200 Steel Cable Retractor",
     "category": "Emergency Protection",
     "price": 176500.0,
     "image": "images/products/Emergency Protection/WORKSAFE® WSFCR200 STEEL CABLE RETRACTOR - 176500.webp",
     "featured": false,
-    "description": "Steel cable retractor identified as WORKSAFE WSFCR200. Ask for the manufacturer specification sheet, cable length, connectors and inspection requirements."
+    "description": "WORKSAFE® Wsfcr200 Steel Cable Retractor from our emergency protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "3m-gb14866-2006-protective-goggle",
-    "name": "3M Protective Goggle - GB14866-2006 Listing",
+    "name": "3M Gb14866 2006 Protective Goggle",
     "category": "Eye Protection",
     "price": 1550.0,
     "image": "images/products/Eye Protection/3M GB14866-2006 PROTECTIVE GOGGLE - 1550.webp",
     "featured": false,
-    "description": "Protective goggle listed with the 3M name and GB14866-2006 reference. Confirm the actual model and documentation; the reference alone is not proof of certification."
+    "description": "3M Gb14866 2006 Protective Goggle from our eye protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "emergency-eye-wash-bottle",
-    "name": "Emergency Eyewash Bottle",
+    "name": "Emergency Eye Wash Bottle",
     "category": "Eye Protection",
     "price": 2000.0,
     "image": "images/products/Eye Protection/EMERGENCY EYE WASH BOTTLE 2000.webp",
     "featured": false,
-    "description": "Bottle from the emergency eyewash range. Ask about capacity, whether solution is included and any expiry or replacement requirements."
+    "description": "Emergency Eye Wash Bottle from our eye protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "vaultex-uv-protection-safety-spectacle-v300",
-    "name": "VAULTEX V300 UV Protection Safety Spectacles",
+    "name": "VAULTEX UV Protection Safety Spectacle V300",
     "category": "Eye Protection",
     "price": 1250.0,
     "image": "images/products/Eye Protection/VAULTEX UV Protection Safety Spectacle V300 - 1250.webp",
     "featured": false,
-    "description": "Safety spectacles listed as VAULTEX V300 with UV protection in the product name. Confirm lens options, fit and supporting protection documentation."
+    "description": "VAULTEX UV Protection Safety Spectacle V300 from our eye protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "100ltr-water-fire-extinguishers",
-    "name": "100 L Water Fire Extinguisher",
+    "name": "100Ltr Water Fire Extinguishers",
     "category": "Fire Protection",
     "price": 269750.0,
     "image": "images/products/Fire Protection/100ltr-water-fire-extinguishers - 269750.webp",
     "featured": false,
-    "description": "Water fire extinguisher listed with a 100 L designation. Confirm its fire classification, supplied configuration and servicing requirements."
+    "description": "100Ltr Water Fire Extinguishers from our fire protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "1kg-dry-powder-fire-extinguisher",
-    "name": "1 kg Dry Powder Fire Extinguisher",
+    "name": "1Kg Dry Powder Fire Extinguisher",
     "category": "Fire Protection",
     "price": 5500.0,
     "image": "images/products/Fire Protection/1KG Dry Powder Fire Extinguisher - 5500.webp",
     "featured": true,
-    "description": "Dry powder fire extinguisher with a listed 1 kg size. Ask about the documented fire rating, mounting accessories and service arrangements."
+    "description": "1Kg Dry Powder Fire Extinguisher from our fire protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "2kg-co-fire-extinguisher",
-    "name": "2 kg CO2 Fire Extinguisher",
+    "name": "2Kg CO₂ Fire Extinguisher",
     "category": "Fire Protection",
     "price": 13500.0,
     "image": "images/products/Fire Protection/2KG CO2 FIRE EXTINGUISHER - 13500.webp",
     "featured": false,
-    "description": "CO2 fire extinguisher with a listed 2 kg size. Confirm its fire rating, supplied accessories and inspection requirements."
+    "description": "2Kg CO₂ Fire Extinguisher from our fire protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "2kg-dry-powder-fire-extinguisher",
-    "name": "2 kg Dry Powder Fire Extinguisher",
+    "name": "2Kg Dry Powder Fire Extinguisher",
     "category": "Fire Protection",
     "price": 8150.0,
     "image": "images/products/Fire Protection/2KG Dry Powder Fire Extinguisher - 8150.webp",
     "featured": false,
-    "description": "Dry powder fire extinguisher listed at 2 kg. Ask which fire rating and mounting arrangement apply to the unit supplied."
+    "description": "2Kg Dry Powder Fire Extinguisher from our fire protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "3kg-co-fire-extinguisher",
-    "name": "3 kg CO2 Fire Extinguisher",
+    "name": "3Kg CO₂ Fire Extinguisher",
     "category": "Fire Protection",
     "price": 15500.0,
     "image": "images/products/Fire Protection/3KG CO2 FIRE EXTINGUISHER - 15500.jpg",
     "featured": false,
-    "description": "CO2 fire extinguisher with a listed 3 kg size. Ask about installation space, fire rating and maintenance arrangements."
+    "description": "3Kg CO₂ Fire Extinguisher from our fire protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "3kg-dry-powder-fire-extinguisher",
-    "name": "3 kg Dry Powder Fire Extinguisher",
+    "name": "3Kg Dry Powder Fire Extinguisher",
     "category": "Fire Protection",
     "price": 9500.0,
     "image": "images/products/Fire Protection/3KG Dry Powder Fire Extinguisher - 9500.webp",
     "featured": false,
-    "description": "Dry powder fire extinguisher listed at 3 kg. Confirm the extinguisher rating, discharge instructions and included accessories."
+    "description": "3Kg Dry Powder Fire Extinguisher from our fire protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "45-kg-fire-extinguisher-trolley",
-    "name": "45 kg Fire Extinguisher Trolley",
+    "name": "45 Kg Fire Extinguisher Trolley",
     "category": "Fire Protection",
     "price": 168500.0,
     "image": "images/products/Fire Protection/45 KG Fire extinguisher trolley - 168500.jpg",
     "featured": false,
-    "description": "Fire extinguisher trolley listed with a 45 kg designation. Confirm the extinguishing agent, configuration and servicing requirements; these are not specified in the source name."
+    "description": "45 Kg Fire Extinguisher Trolley from our fire protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "5kg-dry-powder-fire-extinguisher",
-    "name": "5 kg Dry Powder Fire Extinguisher",
+    "name": "5Kg Dry Powder Fire Extinguisher",
     "category": "Fire Protection",
     "price": 11000.0,
     "image": "images/products/Fire Protection/5KG Dry Powder Fire Extinguisher - 11000.webp",
     "featured": false,
-    "description": "Dry powder fire extinguisher with a listed 5 kg size. Ask for its fire rating, bracket details and servicing instructions."
+    "description": "5Kg Dry Powder Fire Extinguisher from our fire protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "5kg-to-6kg-dry-powder-fire-extinguisher-bracket",
-    "name": "Bracket for 5-6 kg Dry Powder Fire Extinguisher",
+    "name": "5Kg To 6Kg Dry Powder Fire Extinguisher Bracket",
     "category": "Fire Protection",
     "price": 750.0,
     "image": "images/products/Fire Protection/5KG TO 6KG DRY POWDER FIRE EXTINGUISHER BRACKET - 750.webp",
     "featured": false,
-    "description": "Bracket listed for 5-6 kg dry powder fire extinguishers. Confirm compatibility with your extinguisher dimensions and the required fixing method."
+    "description": "5Kg To 6Kg Dry Powder Fire Extinguisher Bracket from our fire protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "6kg-dry-powder-fire-extinguisher",
-    "name": "6 kg Dry Powder Fire Extinguisher",
+    "name": "6Kg Dry Powder Fire Extinguisher",
     "category": "Fire Protection",
     "price": 13700.0,
     "image": "images/products/Fire Protection/6KG Dry Powder Fire Extinguisher - 13700.webp",
     "featured": false,
-    "description": "Dry powder fire extinguisher listed at 6 kg. Confirm the documented fire rating, supplied mount and inspection schedule."
+    "description": "6Kg Dry Powder Fire Extinguisher from our fire protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "9kg-dry-powder-fire-extinguisher",
-    "name": "9 kg Dry Powder Fire Extinguisher",
+    "name": "9Kg Dry Powder Fire Extinguisher",
     "category": "Fire Protection",
     "price": 16400.0,
     "image": "images/products/Fire Protection/9KG Dry Powder Fire Extinguisher - 16400.webp",
     "featured": false,
-    "description": "Dry powder fire extinguisher with a listed 9 kg size. Ask about the fire rating, installation requirements and service support."
+    "description": "9Kg Dry Powder Fire Extinguisher from our fire protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "break-glass-for-key",
-    "name": "Break-Glass Key Box",
+    "name": "Break Glass For Key",
     "category": "Fire Protection",
     "price": 4990.0,
     "image": "images/products/Fire Protection/Break Glass For Key - 4990.webp",
     "featured": false,
-    "description": "Break-glass item identified in the source as being for a key. Confirm the enclosure dimensions, mounting and replacement glass details."
+    "description": "Break Glass For Key from our fire protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "fire-extinguisher-stand",
@@ -396,43 +394,43 @@ window.SP_PRODUCTS = [
     "price": 15000.0,
     "image": "images/products/Fire Protection/FIRE-EXTINGUISHER-STAND - 15000.webp",
     "featured": false,
-    "description": "Stand from the fire extinguisher accessory range. Ask how many units it holds and which extinguisher sizes fit."
+    "description": "Fire Extinguisher Stand from our fire protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "potric-photoelectronic-smoke-alarm-pt98a-smart-fire-safety-sensor",
-    "name": "Potric PT98A Photoelectronic Smoke Alarm",
+    "name": "Potric Photoelectronic Smoke Alarm Pt98A Smart Fire Safety Sensor",
     "category": "Fire Protection",
     "price": 12500.0,
     "image": "images/products/Fire Protection/Potric Photoelectronic Smoke Alarm PT98A – Smart Fire Safety Sensor - 12500.webp",
     "featured": false,
-    "description": "Photoelectronic smoke alarm identified as Potric PT98A. Confirm the power supply, installation instructions and supported alarm functions."
+    "description": "Potric Photoelectronic Smoke Alarm Pt98A Smart Fire Safety Sensor from our fire protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "wall-mountable-fire-blanket",
-    "name": "Wall-Mountable Fire Blanket",
+    "name": "Wall Mountable Fire Blanket",
     "category": "Fire Protection",
     "price": 5000.0,
     "image": "images/products/Fire Protection/Wall mountable fire blanket - 5000.webp",
     "featured": false,
-    "description": "Fire blanket listed in a wall-mountable format. Confirm blanket dimensions, enclosure contents and the supplied use instructions."
+    "description": "Wall Mountable Fire Blanket from our fire protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "3w-aiko-super-as-612-rechargeable-led-headlamp",
-    "name": "AIKO Super AS-612 3W Rechargeable LED Headlamp",
+    "name": "3W AIKO Super As 612 Rechargeable LED Headlamp",
     "category": "Head Protection",
     "price": 2400.0,
     "image": "images/products/Head Protection/3W AIKO Super AS-612 Rechargeable LED Headlamp - 2400.jpg",
     "featured": false,
-    "description": "Rechargeable LED headlamp identified as AIKO Super AS-612 with a 3W designation. Ask about charging accessories, beam settings and runtime."
+    "description": "3W AIKO Super As 612 Rechargeable LED Headlamp from our head protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "auto-darkening-welding-helmet",
-    "name": "Auto-Darkening Welding Helmet",
+    "name": "Auto Darkening Welding Helmet",
     "category": "Head Protection",
     "price": 8000.0,
     "image": "images/products/Head Protection/AUTO-DARKING-WELDING-HELMET - 8000.webp",
     "featured": false,
-    "description": "Welding helmet described as auto-darkening. Confirm the shade range, lens dimensions and suitability for your welding process."
+    "description": "Auto Darkening Welding Helmet from our head protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "chin-guard",
@@ -441,16 +439,16 @@ window.SP_PRODUCTS = [
     "price": 80.0,
     "image": "images/products/Head Protection/chin guard - 80.webp",
     "featured": false,
-    "description": "Chin guard from the head protection accessory range. Confirm the compatible equipment, fitting method and material before ordering."
+    "description": "Chin Guard from our head protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "disposable-head-cap-100-pcs",
-    "name": "Disposable Head Caps - 100 Pieces",
+    "name": "Disposable Head Cap 100 Pcs",
     "category": "Head Protection",
     "price": 800.0,
     "image": "images/products/Head Protection/disposable head cap  - 100 pcs - 800.jpg",
     "featured": false,
-    "description": "Disposable head caps listed as a 100-piece pack. Ask about size, material, colour and pack availability."
+    "description": "Disposable Head Cap 100 Pcs from our head protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "hard-safety-cap",
@@ -459,7 +457,7 @@ window.SP_PRODUCTS = [
     "price": 4000.0,
     "image": "images/products/Head Protection/Hard Safety Cap - 4000.jpg",
     "featured": false,
-    "description": "Hard safety cap from the head protection collection. Confirm its construction and intended protection; do not assume the same rating as a safety helmet."
+    "description": "Hard Safety Cap from our head protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "safety-helmet",
@@ -468,34 +466,34 @@ window.SP_PRODUCTS = [
     "price": 649.0,
     "image": "images/products/Head Protection/Safety Helmet - 649.jpg",
     "featured": true,
-    "description": "Safety helmet from the head protection range. Ask about shell material, suspension, available colours and the documented standard for the supplied model."
+    "description": "Safety Helmet from our head protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "safety-helmet-with-ratchet",
-    "name": "Safety Helmet with Ratchet Adjustment",
+    "name": "Safety Helmet With Ratchet",
     "category": "Head Protection",
     "price": 1849.0,
     "image": "images/products/Head Protection/Safety Helmet with Rachet - 1849.jpg",
     "featured": true,
-    "description": "Safety helmet listed with ratchet adjustment. Confirm the adjustment range, suspension details and compatible accessories."
+    "description": "Safety Helmet With Ratchet from our head protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "safety-helmet-with-visor-full",
-    "name": "Safety Helmet with Full Visor",
+    "name": "Safety Helmet With Visor (Full)",
     "category": "Head Protection",
     "price": 2499.0,
     "image": "images/products/Head Protection/Safety Helmet with visor (full) - 2499.jpg",
     "featured": true,
-    "description": "Safety helmet listed with a full visor. Ask about visor material, coverage and whether the helmet and visor are supplied together."
+    "description": "Safety Helmet With Visor (Full) from our head protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "safety-helmet-with-visor-half",
-    "name": "Safety Helmet with Half Visor",
+    "name": "Safety Helmet With Visor (Half)",
     "category": "Head Protection",
     "price": 1650.0,
     "image": "images/products/Head Protection/Safety Helmet with visor (half) - 1650.jpg",
     "featured": true,
-    "description": "Safety helmet listed with a half visor. Confirm the visor configuration, fit and supporting protection documentation."
+    "description": "Safety Helmet With Visor (Half) from our head protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "welding-hand-shield",
@@ -504,7 +502,7 @@ window.SP_PRODUCTS = [
     "price": 1699.0,
     "image": "images/products/Head Protection/Welding Hand Shield - 1699.jpg",
     "featured": false,
-    "description": "Hand shield from the welding protection range. Ask about its viewing window, lens shade and whether the lens is included."
+    "description": "Welding Hand Shield from our head protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "welding-head-shield",
@@ -513,43 +511,43 @@ window.SP_PRODUCTS = [
     "price": 2200.0,
     "image": "images/products/Head Protection/welding-head-shield - 2200.jpg",
     "featured": false,
-    "description": "Head shield from the welding protection collection. Confirm the headgear adjustment, viewing dimensions and supplied lens shade."
+    "description": "Welding Head Shield from our head protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "disposable-shoe-cover-100pcs",
-    "name": "Disposable Shoe Covers - 100 Pieces",
+    "name": "Disposable Shoe Cover 100Pcs",
     "category": "Leg Protection",
     "price": 800.0,
     "image": "images/products/Leg Protection/disposable shoe cover 100pcs - 800.webp",
     "featured": false,
-    "description": "Disposable shoe covers listed as a 100-piece pack. Confirm size, material and the pack contents before ordering."
+    "description": "Disposable Shoe Cover 100Pcs from our leg protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "safety-shoe-rocklander",
-    "name": "ROCKLANDER Safety Shoe",
+    "name": "Safety Shoe ROCKLANDER",
     "category": "Leg Protection",
     "price": 6500.0,
     "image": "images/products/Leg Protection/SAFETY SHOE – ROCKLANDER - 6500.webp",
     "featured": false,
-    "description": "Safety shoe listed under the ROCKLANDER name. Ask for the exact model, available sizes and documented toe, sole and slip protection details."
+    "description": "Safety Shoe ROCKLANDER from our leg protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "steel-toe-pvc-gum-boot-black",
-    "name": "Black Steel-Toe PVC Gum Boot",
+    "name": "Steel Toe PVC Gum Boot (Black)",
     "category": "Leg Protection",
     "price": 3799.0,
     "image": "images/products/Leg Protection/Steel Toe PVC Gum Boot (Black) - 3799.jpg",
     "featured": false,
-    "description": "Black PVC gum boot described with a steel toe. Confirm boot height, sizing and the protection documentation for the model supplied."
+    "description": "Steel Toe PVC Gum Boot (Black) from our leg protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "steel-toe-pvc-gum-boot-yellow",
-    "name": "Yellow Steel-Toe PVC Gum Boot",
+    "name": "Steel Toe PVC Gum Boot (Yellow)",
     "category": "Leg Protection",
     "price": 3799.0,
     "image": "images/products/Leg Protection/Steel Toe PVC Gum Boot (Yellow) - 3799.jpg",
     "featured": false,
-    "description": "Yellow PVC gum boot described with a steel toe. Ask about available sizes, boot height and the documented protection features."
+    "description": "Steel Toe PVC Gum Boot (Yellow) from our leg protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "white-pvc-gum-boot",
@@ -558,7 +556,7 @@ window.SP_PRODUCTS = [
     "price": 4000.0,
     "image": "images/products/Leg Protection/WHITE-PVC-GUM-BOOT - 4000.webp",
     "featured": false,
-    "description": "White PVC gum boot from the leg protection range. Confirm size and sole details; a protective toe is not specified in the source name."
+    "description": "White PVC Gum Boot from our leg protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "lifebuoy-ring",
@@ -567,43 +565,43 @@ window.SP_PRODUCTS = [
     "price": 9000.0,
     "image": "images/products/Marine Protection/LIFEBUOY RING - 9000.webp",
     "featured": false,
-    "description": "Lifebuoy ring from the marine protection range. Confirm dimensions, supplied rope or accessories and applicable documentation."
+    "description": "Lifebuoy Ring from our marine protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "yamaha-tourist-life-jacket-imported-high-buoyancy-polyethylene-foam-vest-for-water-rescue-boating",
-    "name": "Yamaha Tourist Life Jacket - Polyethylene Foam Vest",
+    "name": "Yamaha Tourist Life Jacket (Imported) High Buoyancy Polyethylene Foam Vest For Water Rescue & Boating",
     "category": "Marine Protection",
     "price": 5250.0,
     "image": "images/products/Marine Protection/YAMAHA TOURIST LIFE JACKET (IMPORTED) - High Buoyancy Polyethylene Foam Vest for Water Rescue & Boating - 5250.webp",
     "featured": false,
-    "description": "Life jacket listed under the Yamaha name and described with polyethylene foam. Confirm size, buoyancy rating and suitability for the intended wearer and activity."
+    "description": "Yamaha Tourist Life Jacket (Imported) High Buoyancy Polyethylene Foam Vest For Water Rescue & Boating from our marine protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "30m-high-visibility-reflective-tape-honeycomb-pattern-diamond-cut",
-    "name": "30 m Reflective Tape - Honeycomb Diamond-Cut Pattern",
+    "name": "30M High Visibility Reflective Tape Honeycomb Pattern Diamond Cut",
     "category": "Miscellaneous",
     "price": 5150.0,
     "image": "images/products/Miscelleneous/30m High Visibility Reflective Tape – Honeycomb Pattern Diamond cut - 5150.webp",
     "featured": false,
-    "description": "Reflective tape listed with a 30 m length and honeycomb diamond-cut pattern. Confirm tape width, colour and application surface requirements."
+    "description": "30M High Visibility Reflective Tape Honeycomb Pattern Diamond Cut from our miscellaneous range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "aiko-as-525-10w-rechargeable-led-torch",
-    "name": "AIKO AS-525 10W Rechargeable LED Torch",
+    "name": "AIKO As 525 10W Rechargeable LED Torch",
     "category": "Miscellaneous",
     "price": 3150.0,
     "image": "images/products/Miscelleneous/AIKO AS-525 – 10W Rechargeable LED Torch - 3150.webp",
     "featured": false,
-    "description": "Rechargeable LED torch identified as AIKO AS-525 with a 10W designation. Ask about battery details, charging equipment and runtime."
+    "description": "AIKO As 525 10W Rechargeable LED Torch from our miscellaneous range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "akko-star-electric-insect-killer-30w-indoor-mosquito-fly-trap-lamp",
-    "name": "AKKO STAR 30W Electric Insect Killer",
+    "name": "Akko Star Electric Insect Killer 30W Indoor Mosquito & Fly Trap Lamp",
     "category": "Miscellaneous",
     "price": 9750.0,
     "image": "images/products/Miscelleneous/AKKO STAR Electric Insect Killer 30W – Indoor Mosquito & Fly Trap Lamp - 9750.webp",
     "featured": false,
-    "description": "AKKO STAR electric insect killer listed at 30W for indoor mosquito and fly trapping. Confirm supply voltage, installation requirements and consumable replacements."
+    "description": "Akko Star Electric Insect Killer 30W Indoor Mosquito & Fly Trap Lamp from our miscellaneous range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "clever-carry-belt",
@@ -612,88 +610,88 @@ window.SP_PRODUCTS = [
     "price": 1650.0,
     "image": "images/products/Miscelleneous/clever carry belt - 1650.jpg",
     "featured": false,
-    "description": "Carry belt identified in the list as Clever Carry Belt. Ask about belt dimensions, intended carrying method and documented load limits."
+    "description": "Clever Carry Belt from our miscellaneous range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "customized-floor-sign-board",
-    "name": "Customised Floor Sign Board",
+    "name": "Customized Floor Sign Board",
     "category": "Miscellaneous",
     "price": 2650.0,
     "image": "images/products/Miscelleneous/customized floor sign board - 2650.webp",
     "featured": false,
-    "description": "Floor sign board listed as customisable. Confirm the wording, artwork, dimensions and production requirements for your sign."
+    "description": "Customized Floor Sign Board from our miscellaneous range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "hand-sanitizer-5l",
-    "name": "Hand Sanitizer - 5 L",
+    "name": "Hand Sanitizer 5L",
     "category": "Miscellaneous",
     "price": 5100.0,
     "image": "images/products/Miscelleneous/hand sanitizer 5L - 5100.webp",
     "featured": false,
-    "description": "Hand sanitizer listed in a 5 L size. Ask for the formulation, label instructions, expiry information and product documentation."
+    "description": "Hand Sanitizer 5L from our miscellaneous range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "me-100l-black-wire-led-christmas-lights",
-    "name": "ME 100L Black-Wire LED Christmas Lights",
+    "name": "Me 100L Black Wire LED Christmas Lights",
     "category": "Miscellaneous",
     "price": 550.0,
     "image": "images/products/Miscelleneous/ME 100L Black Wire LED Christmas Lights - 550.webp",
     "featured": false,
-    "description": "Black-wire LED Christmas lights with the ME 100L designation in the supplied name. Confirm the meaning of 100L, cable length, power requirements and use conditions."
+    "description": "Me 100L Black Wire LED Christmas Lights from our miscellaneous range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "multicolor-golf-umbrella",
-    "name": "Multicolour Golf Umbrella",
+    "name": "Multicolor Golf Umbrella",
     "category": "Miscellaneous",
     "price": 3700.0,
     "image": "images/products/Miscelleneous/Multicolor Golf Umbrella - 3700.webp",
     "featured": false,
-    "description": "Golf umbrella described as multicolour. Ask about canopy dimensions, colour combinations and handle details."
+    "description": "Multicolor Golf Umbrella from our miscellaneous range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "outdoor-convex-mirrors-with-z-bracket",
-    "name": "Outdoor Convex Mirror with Z Bracket",
+    "name": "Outdoor Convex Mirrors With Z Bracket",
     "category": "Miscellaneous",
     "price": 10750.0,
     "image": "images/products/Miscelleneous/OUTDOOR CONVEX MIRRORS WITH Z BRACKET - 10750.webp",
     "featured": false,
-    "description": "Outdoor convex mirror listed with a Z bracket. Confirm mirror diameter, bracket contents and fixing requirements."
+    "description": "Outdoor Convex Mirrors With Z Bracket from our miscellaneous range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "portable-vehicle-under-inspection-mirror",
-    "name": "Portable Vehicle Inspection Mirror",
+    "name": "Portable Vehicle Under Inspection Mirror",
     "category": "Miscellaneous",
     "price": 16150.0,
     "image": "images/products/Miscelleneous/PORTABLE VEHICLE UNDER INSPECTION MIRROR - 16150.webp",
     "featured": false,
-    "description": "Portable mirror listed for vehicle inspection. Confirm mirror size, handle reach and whether lighting is included."
+    "description": "Portable Vehicle Under Inspection Mirror from our miscellaneous range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "safety-net-5m",
-    "name": "Safety Net - 5 m Listing",
+    "name": "Safety Net 5M",
     "category": "Miscellaneous",
     "price": 3100.0,
     "image": "images/products/Miscelleneous/safety net 5M - 3100.webp",
     "featured": false,
-    "description": "Safety net carrying a 5 m designation in the source list. Confirm complete dimensions, mesh details, intended use and any load or fall-protection documentation."
+    "description": "Safety Net 5M from our miscellaneous range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "led-emergency-lamp-rechargeable-emergency-light-twin-spot-10w-2x5w-home-office-shop-led-emergency-lamp",
-    "name": "10W Rechargeable Twin-Spot LED Emergency Lamp (2 x 5W)",
+    "name": "LED Emergency Lamp Rechargeable Emergency Light Twin Spot 10W 2X5W Home Office Shop LED Emergency Lamp",
     "category": "Miscellaneous",
     "price": 12500.0,
     "image": "images/products/Miscelleneous/Screenshot-2025-08-28-at-16-45-39-LED-Emergency-Lamp-Rechargeable-Emergency-Light-Twin-Spot-10W-2x5W-Home-Office-Shop-LED-Emergency-Lamp - 12500.webp",
     "featured": false,
-    "description": "Rechargeable twin-spot LED emergency lamp listed at 10W, with two 5W lights. Ask about battery runtime, charging method and installation options."
+    "description": "LED Emergency Lamp Rechargeable Emergency Light Twin Spot 10W 2X5W Home Office Shop LED Emergency Lamp from our miscellaneous range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "waterproof-leg-cover-reusable-bandage-protector-for-shower-bath-1-piece",
-    "name": "Waterproof Leg Cover - Reusable Bandage Protector, 1 Piece",
+    "name": "Waterproof Leg Cover Reusable Bandage Protector For Shower & Bath 1 Piece",
     "category": "Miscellaneous",
     "price": 5550.0,
     "image": "images/products/Miscelleneous/Waterproof Leg Cover – Reusable Bandage Protector for Shower & Bath  1 Piece - 5550.webp",
     "featured": false,
-    "description": "Reusable leg cover described as a waterproof bandage protector for shower and bath use, listed as one piece. Confirm size, seal instructions and usage limitations."
+    "description": "Waterproof Leg Cover Reusable Bandage Protector For Shower & Bath 1 Piece from our miscellaneous range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "windsock",
@@ -702,16 +700,16 @@ window.SP_PRODUCTS = [
     "price": 5750.0,
     "image": "images/products/Miscelleneous/WINDSOCK - 5750.webp",
     "featured": false,
-    "description": "Windsock from the miscellaneous equipment range. Confirm its length, opening diameter, material and mounting accessories."
+    "description": "Windsock from our miscellaneous range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "3-ply-earloop-disposable-face-mask-100pcs",
-    "name": "3-Ply Earloop Disposable Face Masks - 100 Pieces",
+    "name": "3 Ply Earloop Disposable Face Mask 100Pcs",
     "category": "Respiratory Protection",
     "price": 1000.0,
     "image": "images/products/Respiratory Protection/3 ply Earloop Disposable Face Mask 100pcs - 1000.webp",
     "featured": false,
-    "description": "Disposable earloop face masks listed as 3-ply in a 100-piece pack. Confirm the supplied model and documentation; no medical or respirator certification is specified."
+    "description": "3 Ply Earloop Disposable Face Mask 100Pcs from our respiratory protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "3m-2091-particulate-filter",
@@ -720,97 +718,97 @@ window.SP_PRODUCTS = [
     "price": 1850.0,
     "image": "images/products/Respiratory Protection/3M 2091 Particulate Filter - 1850.webp",
     "featured": false,
-    "description": "Particulate filter listed as 3M 2091. Confirm the genuine product model, pack quantity and compatibility with your respirator."
+    "description": "3M 2091 Particulate Filter from our respiratory protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "3m-3200-single-cartridge-half-mask-with-cartridge",
-    "name": "3M 3200 Half-Mask Respirator with Cartridge",
+    "name": "3M 3200 Single Cartridge Half Mask With Cartridge",
     "category": "Respiratory Protection",
     "price": 6350.0,
     "image": "images/products/Respiratory Protection/3M 3200 Single Cartridge Half-Mask With Cartridge - 6350.webp",
     "featured": false,
-    "description": "Half-mask respirator listed as 3M 3200 with a single cartridge. Confirm the included cartridge type, fit and suitability for the intended exposure."
+    "description": "3M 3200 Single Cartridge Half Mask With Cartridge from our respiratory protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "3m-6200-series-half-mask-respirator-with-3m6006-multi-gas-vapor-cartridge",
-    "name": "3M 6200 Half-Mask Respirator with 6006 Cartridge",
+    "name": "3M 6200 Series Half Mask Respirator With 3M6006 Multi Gas Vapor Cartridge",
     "category": "Respiratory Protection",
     "price": 8250.0,
     "image": "images/products/Respiratory Protection/3M 6200 Series Half Mask Respirator With 3M6006 Multi Gas Vapor Cartridge - 8250.webp",
     "featured": false,
-    "description": "3M 6200 series half-mask respirator listed with a 6006 multi-gas/vapour cartridge. Confirm the included components, fit and exposure suitability before use."
+    "description": "3M 6200 Series Half Mask Respirator With 3M6006 Multi Gas Vapor Cartridge from our respiratory protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "3m-tm-6800-full-face-mask-with-cartridge",
-    "name": "3M 6800 Full-Face Mask with Cartridge",
+    "name": "3M(Tm) 6800 Full Face Mask With Cartridge",
     "category": "Respiratory Protection",
     "price": 25750.0,
     "image": "images/products/Respiratory Protection/3M(tm) 6800 Full Face Mask With Cartridge - 25750.webp",
     "featured": false,
-    "description": "Full-face mask listed as 3M 6800 with a cartridge. Ask which cartridge is included and confirm sizing, fit and application requirements."
+    "description": "3M(Tm) 6800 Full Face Mask With Cartridge from our respiratory protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "3m-filter-retainer-501",
-    "name": "3M 501 Filter Retainer",
+    "name": "3M™ Filter Retainer 501",
     "category": "Respiratory Protection",
     "price": 1650.0,
     "image": "images/products/Respiratory Protection/3M™ Filter Retainer 501 - 1650.webp",
     "featured": false,
-    "description": "Filter retainer identified as 3M 501. Confirm compatibility with your cartridge and filter combination and the number supplied."
+    "description": "3M™ Filter Retainer 501 from our respiratory protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "3m-multi-gas-vapor-cartridge-6006",
-    "name": "3M 6006 Multi-Gas/Vapour Cartridge",
+    "name": "3M™ Multi Gas Vapor Cartridge 6006",
     "category": "Respiratory Protection",
     "price": 5250.0,
     "image": "images/products/Respiratory Protection/3M™ Multi Gas Vapor Cartridge 6006 - 5250.jpg",
     "featured": false,
-    "description": "Multi-gas/vapour cartridge listed as 3M 6006. Confirm compatible respirators, pack contents and the manufacturer guidance for the intended exposure."
+    "description": "3M™ Multi Gas Vapor Cartridge 6006 from our respiratory protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "3m-organic-vapor-acid-gas-cartridge-6003",
-    "name": "3M 6003 Organic Vapour/Acid Gas Cartridge",
+    "name": "3M™ Organic Vapor Acid Gas Cartridge 6003",
     "category": "Respiratory Protection",
     "price": 4950.0,
     "image": "images/products/Respiratory Protection/3M™ Organic Vapor Acid Gas Cartridge 6003 - 4950.webp",
     "featured": false,
-    "description": "Organic vapour/acid gas cartridge identified as 3M 6003. Confirm the cartridge specification, compatible facepiece and replacement guidance."
+    "description": "3M™ Organic Vapor Acid Gas Cartridge 6003 from our respiratory protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "3m-organic-vapor-cartridge-6001",
-    "name": "3M 6001 Organic Vapour Cartridge",
+    "name": "3M™ Organic Vapor Cartridge 6001",
     "category": "Respiratory Protection",
     "price": 2850.0,
     "image": "images/products/Respiratory Protection/3M™ Organic Vapor Cartridge 6001 - 2850.PNG",
     "featured": false,
-    "description": "Organic vapour cartridge listed as 3M 6001. Ask about compatible respirators, pack quantity and the manufacturer selection guidance."
+    "description": "3M™ Organic Vapor Cartridge 6001 from our respiratory protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "3m-particulate-filter-5n11",
-    "name": "3M 5N11 Particulate Filter",
+    "name": "3M™ Particulate Filter 5N11",
     "category": "Respiratory Protection",
     "price": 1400.0,
     "image": "images/products/Respiratory Protection/3M™ Particulate Filter 5N11 - 1400.webp",
     "featured": false,
-    "description": "Particulate filter identified as 3M 5N11. Confirm the required retainer, compatible respirator arrangement and pack quantity."
+    "description": "3M™ Particulate Filter 5N11 from our respiratory protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "np306-double-respiratory-with-dust-cartridge",
-    "name": "NP306 Respirator with Dust Cartridge",
+    "name": "Np306 Double Respiratory With Dust Cartridge",
     "category": "Respiratory Protection",
     "price": 2600.0,
     "image": "images/products/Respiratory Protection/NP306 Double Respiratory With Dust Cartridge - 2600.webp",
     "featured": false,
-    "description": "Respirator listed as NP306 with a dust cartridge. Confirm the facepiece configuration, included filters and documented protection before selection."
+    "description": "Np306 Double Respiratory With Dust Cartridge from our respiratory protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "np306-dust-cartridge",
-    "name": "NP306 Dust Cartridge",
+    "name": "Np306 Dust Cartridge",
     "category": "Respiratory Protection",
     "price": 600.0,
     "image": "images/products/Respiratory Protection/NP306 Dust Cartridge - 600.webp",
     "featured": false,
-    "description": "Dust cartridge listed for the NP306 range. Confirm the compatible facepiece, cartridge specification and replacement instructions."
+    "description": "Np306 Dust Cartridge from our respiratory protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "powecom-3600-gas-mask",
@@ -819,16 +817,16 @@ window.SP_PRODUCTS = [
     "price": 3250.0,
     "image": "images/products/Respiratory Protection/POWECOM-3600 Gas Mask - 3250.webp",
     "featured": false,
-    "description": "Gas mask identified in the source as POWECOM 3600. Ask for the exact facepiece and filter combination and confirm suitability for the intended exposure."
+    "description": "POWECOM 3600 Gas Mask from our respiratory protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "plastic-chain-safety-barrier-plastic-links-82-foot",
-    "name": "Plastic Chain Safety Barrier - 82 ft",
+    "name": "Plastic Chain Safety Barrier Plastic Links 82 Foot",
     "category": "Road Protection",
     "price": 4150.0,
     "image": "images/products/Road Protection/PLASTIC CHAIN SAFETY BARRIER PLASTIC LINKS 82 FOOT - 4150.webp",
     "featured": false,
-    "description": "Plastic-link safety barrier chain listed with an 82 ft length. Confirm the link dimensions, colour and whether posts or connectors are included."
+    "description": "Plastic Chain Safety Barrier Plastic Links 82 Foot from our road protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "solar-flashing-warning-light",
@@ -837,16 +835,16 @@ window.SP_PRODUCTS = [
     "price": 4750.0,
     "image": "images/products/Road Protection/SOLAR FLASHING WARNING LIGHT - 4750.webp",
     "featured": false,
-    "description": "Warning light described as solar-powered with a flashing function. Confirm mounting, light colour, charging conditions and operating time."
+    "description": "Solar Flashing Warning Light from our road protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "stop-go-blinking-light-signage-bo",
-    "name": "STOP and GO Blinking Light Signage (BO)",
+    "name": "Stop & Go Blinking Light Signage (Bo)",
     "category": "Road Protection",
     "price": 5100.0,
     "image": "images/products/Road Protection/STOP & GO BLINKING LIGHT SIGNAGE (BO) - 5100.webp",
     "featured": false,
-    "description": "Blinking light signage carrying STOP and GO wording and a BO designation. Confirm the sign format, dimensions and power requirements."
+    "description": "Stop & Go Blinking Light Signage (Bo) from our road protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "traffic-road-cone",
@@ -855,7 +853,7 @@ window.SP_PRODUCTS = [
     "price": 3500.0,
     "image": "images/products/Road Protection/traffic road cone - 3500.jpg",
     "featured": false,
-    "description": "Traffic cone from the road protection collection. Ask about cone height, base dimensions, colour and reflective features."
+    "description": "Traffic Road Cone from our road protection range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "danger-electricity-sign",
@@ -864,16 +862,16 @@ window.SP_PRODUCTS = [
     "price": 2100.0,
     "image": "images/products/Signs & Boards/DANGER ELECTRICITY SIGN - 2100.webp",
     "featured": false,
-    "description": "Safety sign carrying Danger Electricity wording. Confirm the sign dimensions, material and mounting requirements for your location."
+    "description": "Danger Electricity Sign from our signs & boards range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "danger-men-at-work-safety-sign",
-    "name": "Danger Men at Work Sign",
+    "name": "Danger Men At Work Safety Sign",
     "category": "Signs & Boards",
     "price": 2100.0,
     "image": "images/products/Signs & Boards/DANGER MEN AT WORK SAFETY SIGN - 2100.webp",
     "featured": false,
-    "description": "Safety sign carrying Danger Men at Work wording. Ask about size, material and whether a stand or fixing accessories are included."
+    "description": "Danger Men At Work Safety Sign from our signs & boards range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "fire-assembly-point-sign",
@@ -882,7 +880,7 @@ window.SP_PRODUCTS = [
     "price": 3150.0,
     "image": "images/products/Signs & Boards/FIRE-ASSEMBLY-POINT-SIGN - 3150.webp",
     "featured": false,
-    "description": "Sign identifying a fire assembly point. Confirm dimensions, material and the layout required for your designated assembly location."
+    "description": "Fire Assembly Point Sign from our signs & boards range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "fire-extinguisher-sign",
@@ -891,7 +889,7 @@ window.SP_PRODUCTS = [
     "price": 1200.0,
     "image": "images/products/Signs & Boards/FIRE-EXTINGUISHER-SIGN - 1200.webp",
     "featured": false,
-    "description": "Sign identifying a fire extinguisher location. Ask about size, material and mounting for your intended placement."
+    "description": "Fire Extinguisher Sign from our signs & boards range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "no-smoking-sign",
@@ -900,7 +898,7 @@ window.SP_PRODUCTS = [
     "price": 750.0,
     "image": "images/products/Signs & Boards/NO-SMOKING-SIGN - 750.webp",
     "featured": false,
-    "description": "Safety sign with No Smoking wording. Confirm dimensions, material and the required fixing method."
+    "description": "No Smoking Sign from our signs & boards range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   },
   {
     "id": "warehouse-safety-sign",
@@ -909,6 +907,6 @@ window.SP_PRODUCTS = [
     "price": 3000.0,
     "image": "images/products/Signs & Boards/WAREHOUSE SAFETY SIGN - 3000.webp",
     "featured": false,
-    "description": "Safety sign from the warehouse range. Confirm the exact wording, symbols, size and material before production or supply."
+    "description": "Warehouse Safety Sign from our signs & boards range. Contact SP Safety to confirm specifications, available options and suitability for your requirements."
   }
 ];
