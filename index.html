@@ -24,6 +24,173 @@
     <script defer src="data/products.js"></script>
     <script defer src="js/shop.js"></script>
     <link rel="stylesheet" href="css/shop.css" />
+    <style>
+      .interior-spotlight {
+        padding-block: 3.5rem;
+      }
+
+      .interior-feature {
+        display: grid;
+        grid-template-columns: 0.85fr 1.15fr;
+        min-height: 390px;
+        background: #f3f1ec;
+        overflow: hidden;
+        border-radius: 5px;
+      }
+
+      /* Content */
+
+      .interior-copy {
+        padding: 3.5rem 3rem;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+      }
+
+      .interior-eyebrow {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 2px;
+        color: #77746d;
+        margin-bottom: 28px;
+      }
+
+      .interior-line {
+        width: 25px;
+        height: 1px;
+        background: #a58b61;
+      }
+
+      .interior-brand {
+        font-size: 17px;
+        font-weight: 800;
+        letter-spacing: 2px;
+        color: #252a2b;
+        margin-bottom: 22px;
+      }
+
+      .interior-brand span {
+        font-weight: 400;
+        font-size: 12px;
+        letter-spacing: 2.5px;
+        margin-left: 5px;
+      }
+
+      .interior-copy h2 {
+        font-size: clamp(30px, 3.2vw, 43px);
+        line-height: 1.15;
+        font-weight: 600;
+        letter-spacing: -1.5px;
+        color: #202728;
+        margin: 0 0 20px;
+      }
+
+      .interior-description {
+        max-width: 390px;
+        font-size: 14px;
+        line-height: 1.85;
+        color: #686b68;
+        margin-bottom: 28px;
+      }
+
+      .interior-cta {
+        display: inline-flex;
+        align-items: center;
+        gap: 25px;
+        padding: 15px 21px;
+        background: #252c2b;
+        color: #fff;
+        text-decoration: none;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.3px;
+        transition: background 0.25s ease;
+      }
+
+      .interior-cta:hover {
+        background: #a58b61;
+      }
+
+      .interior-cta span {
+        font-size: 17px;
+      }
+
+      .interior-domain {
+        margin-top: 22px;
+        font-size: 9px;
+        letter-spacing: 2px;
+        color: #99958b;
+      }
+
+      /* Image */
+
+      .interior-art {
+        position: relative;
+        min-height: 390px;
+        overflow: hidden;
+        background: #d8d4ca;
+      }
+
+      .interior-art img {
+        width: 100%;
+        height: 100%;
+        min-height: 390px;
+        object-fit: cover;
+        display: block;
+      }
+
+      .interior-image-caption {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: 35px 28px 22px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        color: #fff;
+        background: linear-gradient(transparent, rgba(0, 0, 0, 0.48));
+        font-size: 9px;
+        letter-spacing: 1.8px;
+      }
+
+      /* Responsive */
+
+      @media (max-width: 768px) {
+        .interior-spotlight {
+          padding-block: 2.5rem;
+        }
+
+        .interior-feature {
+          grid-template-columns: 1fr;
+        }
+
+        .interior-copy {
+          padding: 2.5rem 1.75rem;
+        }
+
+        .interior-copy h2 {
+          font-size: 34px;
+        }
+
+        .interior-art,
+        .interior-art img {
+          min-height: 280px;
+        }
+      }
+
+      @media (max-width: 420px) {
+        .interior-image-caption {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+      }
+    </style>
   </head>
   <body id="page-top">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -91,8 +258,9 @@
                     >
                       <path d="M3 3h2l2.5 12h11l2-8H6" />
                       <circle cx="9" cy="20" r="1" />
-                      <circle cx="18" cy="20" r="1" /></svg
-                    ><span class="cart-badge" data-cart-count aria-hidden="true"
+                      <circle cx="18" cy="20" r="1" />
+                    </svg>
+                    <span class="cart-badge" data-cart-count aria-hidden="true"
                       >0</span
                     ></span
                   ><span class="nav-cart-label">My cart</span></a
@@ -271,6 +439,7 @@
           </div>
         </div>
       </section>
+      <!--
       <section
         class="brands-section section-space"
         id="brands"
@@ -430,6 +599,8 @@
           </div>
         </div>
       </section>
+      -->
+
       <section
         class="interior-spotlight section-space"
         aria-labelledby="interior-title"
@@ -437,160 +608,48 @@
         <div class="container">
           <div class="interior-feature">
             <div class="interior-copy">
-              <p class="section-kicker"><span></span> Website spotlight</p>
-              <p class="interior-brand">GST <span>INTERIOR MASTERS</span></p>
+              <p class="interior-brand">GST INTERIOR DESIGN MASTERS</p>
+
               <h2 id="interior-title">
-                A fresh perspective.<br />A space of your own.
+                Refined Living.<br />
+                Beautifully Designed.
               </h2>
-              <p>
-                Looking beyond the workday essentials? Take a moment to explore
-                GST Interior Masters and find inspiration for your next space.
+
+              <p class="interior-description">
+                Discover thoughtfully selected glassware and interior essentials
+                that bring elegance, character and timeless style to your
+                spaces.
               </p>
+
               <a
                 class="interior-cta"
                 href="https://www.gstinteriormasters.com/"
                 target="_blank"
                 rel="noopener noreferrer"
-                >Explore GST Interior Masters
-                <span aria-hidden="true">↗</span></a
-              ><span class="interior-domain"
-                >gstinteriormasters.com <span>• Opens in a new tab</span></span
               >
+                Explore GST Interior Masters
+              </a>
+
+              <span class="interior-domain"> GSTINTERIORMASTERS.COM </span>
             </div>
-            <div
-              class="interior-art"
-              role="img"
-              aria-label="Decorative illustration of a contemporary interior with an arched window, seating and a plant"
-            >
-              <svg
-                viewBox="0 0 640 620"
-                xmlns="http://www.w3.org/2000/svg"
-                aria-hidden="true"
-              >
-                <defs>
-                  <linearGradient id="room" x2="1" y2="1">
-                    <stop stop-color="#e5dfd1" />
-                    <stop offset="1" stop-color="#c8bcaa" />
-                  </linearGradient>
-                  <linearGradient id="glass" x2="0" y2="1">
-                    <stop stop-color="#82978d" />
-                    <stop offset="1" stop-color="#b4bca5" />
-                  </linearGradient>
-                </defs>
-                <path fill="url(#room)" d="M0 0h640v620H0z" />
-                <path d="M0 465h640v155H0z" fill="#b4a18b" />
-                <path d="M90 465V175a130 130 0 01260 0v290z" fill="#f3ebdc" />
-                <path
-                  d="M108 465V175a112 112 0 01224 0v290z"
-                  fill="url(#glass)"
-                />
-                <path
-                  d="M220 65v400M108 255h224"
-                  stroke="#ece3d3"
-                  stroke-width="9"
-                />
-                <path
-                  d="M383 0h14v465h-14zm27 0h7v465h-7zm19 0h7v465h-7zm19 0h7v465h-7zm19 0h7v465h-7zm19 0h7v465h-7zm19 0h7v465h-7"
-                  fill="#b7a88e"
-                  opacity=".4"
-                />
-                <ellipse cx="305" cy="532" rx="225" ry="55" fill="#d7c8b1" />
-                <rect
-                  x="110"
-                  y="371"
-                  width="309"
-                  height="123"
-                  rx="30"
-                  fill="#686c57"
-                />
-                <rect
-                  x="126"
-                  y="350"
-                  width="132"
-                  height="99"
-                  rx="23"
-                  fill="#7b7e66"
-                />
-                <rect
-                  x="268"
-                  y="350"
-                  width="134"
-                  height="99"
-                  rx="23"
-                  fill="#82846b"
-                />
-                <rect
-                  x="91"
-                  y="421"
-                  width="347"
-                  height="66"
-                  rx="24"
-                  fill="#73755e"
-                />
-                <path
-                  d="M124 480v30m281-30v30"
-                  stroke="#514936"
-                  stroke-width="9"
-                />
-                <rect
-                  x="299"
-                  y="478"
-                  width="179"
-                  height="20"
-                  rx="10"
-                  fill="#513f2e"
-                />
-                <path
-                  d="M324 496l-12 69m140-69l10 69"
-                  stroke="#513f2e"
-                  stroke-width="8"
-                />
-                <ellipse cx="386" cy="477" rx="19" ry="5" fill="#cec2a9" />
-                <path d="M373 454h26l-6 22h-14z" fill="#eee5d3" />
-                <path
-                  d="M539 418v-121m-1 68l-30-47m31 11l28-46"
-                  stroke="#4d6250"
-                  stroke-width="5"
-                />
-                <g fill="#5e7359">
-                  <ellipse
-                    cx="510"
-                    cy="314"
-                    rx="13"
-                    ry="30"
-                    transform="rotate(-30 510 314)"
-                  />
-                  <ellipse
-                    cx="565"
-                    cy="285"
-                    rx="14"
-                    ry="33"
-                    transform="rotate(27 565 285)"
-                  />
-                  <ellipse cx="539" cy="286" rx="12" ry="30" />
-                  <ellipse
-                    cx="565"
-                    cy="342"
-                    rx="13"
-                    ry="29"
-                    transform="rotate(40 565 342)"
-                  />
-                </g>
-                <path d="M509 407h61l-10 75h-41z" fill="#9a755b" />
-                <path d="M0 0h35v620H0z" fill="#c0b399" opacity=".4" />
-                <path
-                  d="M0 0h640v620H0z"
-                  stroke="#fff"
-                  stroke-opacity=".1"
-                  fill="none"
-                /></svg
-              ><span class="interior-art-note"
-                >Inspired spaces. New possibilities.</span
-              >
+
+            <div class="interior-art">
+              <!-- Replace with the actual glassware product photograph -->
+              <img
+                src="images/placeholder-glassware.jpg"
+                alt="Premium glassware collection by GST Interior Masters"
+                loading="lazy"
+              />
+
+              <div class="interior-image-caption">
+                <span>THE ART OF EVERYDAY LIVING</span>
+                <span>GST INTERIOR DESIGN MASTERS</span>
+              </div>
             </div>
           </div>
         </div>
       </section>
+
       <section class="section-space promo" id="essentials">
         <div class="container">
           <div class="promo-heading">
